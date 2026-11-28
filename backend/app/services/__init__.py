@@ -18,6 +18,9 @@ from app.services.charter import CharterService
 from app.services.berth import BerthService
 from app.services.manifest import ManifestService
 from app.services.voyage_log import VoyageLogService
+from app.services.log_revision import LogRevisionService
+from app.services.closure_receipt import ClosureReceiptService
+from app.services.supplementary_evidence import SupplementaryEvidenceService
 from app.services.maintenance import MaintenanceService
 from app.services.crew_cert import CrewCertService
 from app.services.dispatch_note import DispatchNoteService
@@ -40,6 +43,9 @@ SERVICES: dict[str, BaseModuleService] = {
     "berth": BerthService(),
     "manifest": ManifestService(),
     "voyage_log": VoyageLogService(),
+    "log_revision": LogRevisionService(),
+    "closure_receipt": ClosureReceiptService(),
+    "supplementary_evidence": SupplementaryEvidenceService(),
     "maintenance": MaintenanceService(),
     "crew_cert": CrewCertService(),
     "dispatch_note": DispatchNoteService(),

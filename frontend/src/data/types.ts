@@ -18,6 +18,8 @@ export type ModuleMeta = {
   actions: string[]
   actionTargets: Record<string, string>
   metrics: string[]
+  /** 登记时可留空、由后端自动生成的字段 */
+  autoFields?: string[]
 }
 
 export type PageResult = {

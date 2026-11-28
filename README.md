@@ -11,7 +11,7 @@
 .
 ├── frontend/                 Vue 3 + Vite + TypeScript 前端
 │   ├── src/views/WorkbenchView.vue|tsx  全部模块共享工作台
-│   ├── src/data/modules.ts              18个业务模块配置
+│   ├── src/data/modules.ts              23个业务模块配置
 │   ├── src/api/              统一请求封装
 │   └── vite.config.ts        dev server 配置（open: false）
 ├── backend/                  FastAPI（Python） 后端
@@ -60,12 +60,15 @@ npm run dev
 | 箱号登记 | `container` | 集装箱 | 箱号、箱型尺寸、封条编号 |
 | 气象预警 | `weather_alert` | 预警通知 | 预警海域、预警类型、预警等级 |
 | 事故记录 | `accident_log` | 事故记录 | 发生时间、发生海域、涉事船舶 |
+| 结案回执 | `closure_receipt` | 结案回执 | 结案号、事故编号、引用版本号 |
+| 补充证据 | `supplementary_evidence` | 补充证据单 | 证据单号、关联结案号、新船位经纬度 |
 | 船舶检验 | `inspection` | 检验记录 | 船舶编号、检验类型、检验机构 |
 | 通关申报 | `clearance` | 申报单 | 航次编号、申报类型、申报港口 |
 | 租船合约 | `charter` | 合约单 | 租用船舶、承租方、日租金 |
 | 泊位安排 | `berth` | 泊位安排 | 港口名称、泊位编号、靠泊船舶 |
 | 舱单编制 | `manifest` | 舱单 | 航次编号、货物清单、托运方汇总 |
 | 航海日志 | `voyage_log` | 日志条目 | 航次编号、记录时刻、船位经纬度 |
+| 日志修订 | `log_revision` | 修订记录 | 日志编号、版本号、采纳办理 |
 | 船舶保养 | `maintenance` | 保养记录 | 船舶编号、保养项目、保养周期 |
 | 船员证书 | `crew_cert` | 证书记录 | 船员姓名、证书类型、证书编号 |
 | 调度指令 | `dispatch_note` | 指令单 | 接收船舶、指令内容、发出时间 |

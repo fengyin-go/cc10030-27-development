@@ -8,7 +8,8 @@ class VoyageLogService(BaseModuleService):
     MODULE = "voyage_log"
     ENTITY = "日志条目"
     OPERATION_TERM = "签阅日志"
-    LIST_FIELDS = ["航次编号", "记录时刻", "船位经纬度", "航速节", "海况等级", "事件描述", "值班人员", "备注说明"]
+    # 结案引用：根据结案证据回执保留本次结案实际引用的内容，更正日志不改写
+    LIST_FIELDS = ["航次编号", "记录时刻", "船位经纬度", "航速节", "海况等级", "事件描述", "值班人员", "备注说明", "结案引用"]
     REQUIRED_FIELDS = ["航次编号", "记录时刻", "船位经纬度"]
     STATUS_ORDER = ["草稿", "待签阅", "已签阅", "已封存"]
     ACTION_RULES = {"签阅日志": "已签阅", "修正记录": "草稿", "封存日志": "已封存"}
